@@ -43,77 +43,12 @@ window.achievements = [
     { year: 2026, title: "Cambridge Battlecode Autumn Sprint 1", preview: "Quarterfinalists - 601 Teams", desc: "Reached the quarterfinals of Cambridge Battlecode Autumn 2026 Sprint 1 as a member of Tartarus (renamed to Olympus).", link: "https://2026a.battlecode.co.uk/game/team/59f5706f-16db-4ae0-bb3f-deadb41cdc50" },
     { year: 2026, title: "Cambridge Battlecode Autumn Sprint 2", preview: "Round of 32 - 692 Teams", desc: "Reached the round of 32 in Cambridge Battlecode Autumn 2026 Sprint 2 as a member of Olympus.", link: "https://2026a.battlecode.co.uk/game/team/59f5706f-16db-4ae0-bb3f-deadb41cdc50" },
     { year: 2026, title: "Cambridge Battlecode Autumn Sprint 3", preview: "Round of 32 - 713 Teams", desc: "Reached the round of 32 in Cambridge Battlecode Autumn 2026 Sprint 3 as a member of Olympus.", link: "https://2026a.battlecode.co.uk/game/team/59f5706f-16db-4ae0-bb3f-deadb41cdc50" },
-    { year: 2026, title: "AIOI", preview: "300 Points", desc: "300 out of 400 points in the Australian Informatics Olympiad Invitational competitive programming contest.", link: "https://aio.edu.au"},
+    { year: 2026, title: "AIOI", preview: "300/400 Points - Round 2", desc: "Scored 300 out of 400 points in Round 2 of the Australian Informatics Olympiad Invitational.", link: "https://aio.edu.au"},
     { year: 2026, title: "AIO School of Excellence Selections", preview: "School of Excellence | 30 Students", desc: "Attended the Australian Informatics School of Excellence with 29 other students at ANU", link: "https://orac.amt.edu.au/hub/competitions"},
     
     { year: 2026, title: "AMC", preview: "Distinction Top 4%", desc: "Australian Mathematics Competition.", link: "https://www.amt.edu.au" },
 ];
 window.projectItems = [
-    {
-        year: 2026,
-        sortDate: "2026-06-20",
-        dateLabel: "2026",
-        title: "The Australian School System Beta",
-        description: "Released a beta version of a school-themed hunger games simulation.",
-        category: "project",
-        tag: "Project",
-        link: "https://ilikcodinggit.github.io/TheAustralianSchoolSystem/",
-        sourceLabel: "Web game"
-    },
-    {
-        year: 2026,
-        sortDate: "2026-03-07",
-        dateLabel: "2026",
-        title: "Noble Steed - Steam release",
-        description: "Released demo of Noble Steed on Steam, currently at 1,809 downloads.",
-        category: "project",
-        tag: "Project",
-        link: "https://store.steampowered.com/app/4179170/",
-        sourceLabel: "Steam page"
-    },
-    {
-        year: 2026,
-        sortDate: "2026-02-03",
-        dateLabel: "2026",
-        title: "Normanhurst Nitro Scouting App",
-        description: "Helped develop a scouting app with Normanhurst Nitro for collecting and reviewing FRC match data. No public link available.",
-        category: "project",
-        tag: "Project",
-        sourceLabel: "Private project"
-    },
-    {
-        year: 2025,
-        sortDate: "2025-10-07",
-        dateLabel: "2025",
-        title: "Rotting Depths",
-        description: "Released the Rotting Depths demo on itch.io.",
-        category: "project",
-        tag: "Project",
-        link: "https://ilikcoding.itch.io/rotting-depths-demo",
-        sourceLabel: "itch.io"
-    },
-    {
-        year: 2025,
-        sortDate: "2025-07-22",
-        dateLabel: "2025",
-        title: "Gearbound",
-        description: "Released Gearbound on itch.io.",
-        category: "project",
-        tag: "Project",
-        link: "https://ilikcoding.itch.io/gearbound",
-        sourceLabel: "itch.io"
-    },
-    {
-        year: 2025,
-        sortDate: "2025-07-08",
-        dateLabel: "2025",
-        title: "Ancient Tomb",
-        description: "Released Ancient Tomb on itch.io.",
-        category: "project",
-        tag: "Project",
-        link: "https://ilikcoding.itch.io/ancient-tomb",
-        sourceLabel: "itch.io"
-    },
     {
         year: 2024,
         sortDate: "2024-06-01",
@@ -161,7 +96,7 @@ window.portfolioStats = (() => {
         "2024 Grok Web perfect score HD",
         "2025 AIO gold 400",
         "2025 AMC distinction top 4 percent",
-        "2026 AIO gold 500",
+        "2026 AIO silver 500",
         "2026 AIO Invitational Round 2 300/400",
         "2026 AIO School of Excellence selection"
     ];
