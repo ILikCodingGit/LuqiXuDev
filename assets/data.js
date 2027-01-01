@@ -49,6 +49,7 @@ window.achievements = [
     { year: 2026, title: "AMC", preview: "Distinction Top 4%", desc: "Australian Mathematics Competition.", link: "https://www.amt.edu.au" },
 ];
 window.projectItems = [
+    {"year":2026,"sortDate":"2026-12-26","dateLabel":"2026","title":"GAMBIT Browser","description":"A custom desktop browser for Windows and Linux, featuring cardistry-inspired animated tab switching, workspace management, split-view browsing, custom keyboard shortcuts and integrated website theming.","category":"project","tag":"Project","sourceLabel":"Desktop browser"},
     {
         year: 2024,
         sortDate: "2024-06-01",
