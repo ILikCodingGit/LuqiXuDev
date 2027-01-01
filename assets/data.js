@@ -44,7 +44,7 @@ window.achievements = [
     { year: 2026, title: "Cambridge Battlecode Autumn Sprint 2", preview: "Round of 32 - 692 Teams", desc: "Reached the round of 32 in Cambridge Battlecode Autumn 2026 Sprint 2 as a member of Olympus.", link: "https://2026a.battlecode.co.uk/game/team/59f5706f-16db-4ae0-bb3f-deadb41cdc50" },
     { year: 2026, title: "Cambridge Battlecode Autumn Sprint 3", preview: "Round of 32 - 713 Teams", desc: "Reached the round of 32 in Cambridge Battlecode Autumn 2026 Sprint 3 as a member of Olympus.", link: "https://2026a.battlecode.co.uk/game/team/59f5706f-16db-4ae0-bb3f-deadb41cdc50" },
     { year: 2026, title: "AIOI", preview: "300 Points", desc: "300 out of 400 points in the Australian Informatics Olympiad Invitational competitive programming contest.", link: "https://aio.edu.au"},
-    { year: 2026, title: "AIO School of Excellence Selections", preview: "School of Excellence ~30 Students", desc: "Selected for the Australian Informatics School of Excellence with approximately 30 students", link: "https://orac.amt.edu.au/hub/competitions"},
+    { year: 2026, title: "AIO School of Excellence Selections", preview: "School of Excellence | 30 Students", desc: "Attended the Australian Informatics School of Excellence with 29 other students at ANU", link: "https://orac.amt.edu.au/hub/competitions"},
     
     { year: 2026, title: "AMC", preview: "Distinction Top 4%", desc: "Australian Mathematics Competition.", link: "https://www.amt.edu.au" },
 ];
