@@ -7,7 +7,15 @@
     <meta content="Luqi Xu — competitive programming, software projects, leadership and piano arrangements." name="description"/>
     <title>Projects · Luqi Xu</title>
     <link href="styles/site.css" rel="stylesheet"/>
-  </head>
+  <style>
+.project-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0;}
+.project-gallery a {display:block;overflow:hidden;border-radius:5px;background:#17151a;border:1px solid #514734;}
+.project-gallery a:first-child {grid-column:1/-1;}
+.project-gallery img {display:block;width:100%;height:100%;aspect-ratio:16/10;object-fit:contain;}
+.project-gallery a:hover {border-color:#e7bf59;}
+.project-card .bottom .text-link {display:inline-block;margin-top:12px;}
+</style>
+</head>
   <body data-page="projects.html" id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div aria-hidden="true" class="reading-progress"></div>
@@ -44,7 +52,7 @@
       <a href="https://www.youtube.com/@ILikCoding" rel="noopener noreferrer" target="_blank">YOUTUBE <svg aria-hidden="true" width="0.9em" height="0.9em" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:-0.08em"><path d="M4 12L12 4M6 4H12V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></svg></a>
       <a href="#top">BACK TO TOP <svg aria-hidden="true" width="0.85em" height="0.85em" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:inline-block;vertical-align:-0.06em"><path d="M8 13V3M4.5 6.5L8 3L11.5 6.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></svg></a>
     </footer>
-    <script src="assets/data.js?v=20270101-1"></script>
-    <script src="assets/site.js"></script>
+    <script src="assets/data.js?v=20270101-2"></script>
+    <script src="assets/site.js?v=20270101-2"></script>
   </body>
 </html>
