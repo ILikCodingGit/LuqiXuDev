@@ -49,6 +49,7 @@ window.achievements = [
     { year: 2026, title: "AMC", preview: "Distinction Top 4%", desc: "Australian Mathematics Competition.", link: "https://www.amt.edu.au" },
 ];
 window.projectItems = [
+    {"year":2026,"sortDate":"2026-12-31","dateLabel":"2026","title":"Luna","description":"An interactive 3D MIDI piano visualiser with animated hands, realistic piano mechanics, custom lighting and note colours, live playback and video export. Built on an existing open-source piano visualiser.","category":"project","tag":"Project","sourceLabel":"Music visualisation"},
     {"year":2026,"sortDate":"2026-12-26","dateLabel":"2026","title":"GAMBIT Browser","description":"A custom desktop browser for Windows and Linux, featuring cardistry-inspired animated tab switching, workspace management, split-view browsing, custom keyboard shortcuts and integrated website theming.","category":"project","tag":"Project","sourceLabel":"Desktop browser"},
     {
         year: 2024,
